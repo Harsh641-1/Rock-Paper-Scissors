@@ -10,7 +10,11 @@ function getComputerChoice(){
     }
 }
 
-console.log(getComputerChoice())
+function getHumanChoice(){
+    choice = prompt('Choose rock, paper or scissors:')
+    return choice
+}
 
-console.log(getComputerChoice())
+
+
 
