@@ -11,10 +11,10 @@ function getComputerChoice(){
 }
 
 function getHumanChoice(){
-    choice = prompt('Choose rock, paper or scissors:')
-    return choice
+    choice = prompt('Choose rock, paper or scissors:');
+    return choice;
 }
 
-
-
+let humanScore = 0;
+let computerScore = 0;
 
