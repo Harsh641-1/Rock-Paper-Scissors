@@ -67,7 +67,13 @@ buttons.forEach((button) => {
         para.textContent = result
         div.textContent = scoreboard;
 
-        
+        if (humanScore === 5 || computerScore === 5){
+            winner = humanScore > computerScore ? 'You won!': 'Computer Won';
+            para.textContent = winner;
+            div.textContent = 'Game Over'
+            humanScore = 0;
+            computerScore = 0;
+        }
         
         
     })
