@@ -61,11 +61,6 @@ function winner(){
     }
 }
 
-playRound(getHumanChoice(),getComputerChoice());
-playRound(getHumanChoice(),getComputerChoice());
-playRound(getHumanChoice(),getComputerChoice());
-playRound(getHumanChoice(),getComputerChoice());
-playRound(getHumanChoice(),getComputerChoice());
 
 winner()
      
