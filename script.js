@@ -9,11 +9,7 @@ function getComputerChoice(){
         return 'scissors';
     }
 }
-
-
-
-
- function playRound(humanChoice,computerChoice){
+function playRound(humanChoice,computerChoice){
     humanChoice = humanChoice.toLowerCase();
     if (humanChoice === 'rock' && computerChoice === 'paper'){
         computerScore++;
